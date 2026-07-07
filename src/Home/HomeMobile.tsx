@@ -1,3 +1,4 @@
+import { scrollToID } from "./helpers";
 import {
   IntroductionSections,
   ProjectsSection,
@@ -7,10 +8,13 @@ import {
 } from "./Sections";
 
 function HomeMobile() {
+  const scrollToProjects = () => {
+    scrollToID("projects");
+  };
   return (
     <div id="page">
       <Headers />
-      <IntroductionSections />
+      <IntroductionSections onPressProjects={scrollToProjects} />
       <main>
         <SkillsSection />
         <ProjectsSection />

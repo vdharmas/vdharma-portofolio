@@ -1,4 +1,4 @@
-import type { HomePageSections } from "../homeSections";
+import type { HomePageSections } from "../../types";
 
 type HeadersProps = {
   activeSection?: HomePageSections;
@@ -37,7 +37,6 @@ export default function DesktopHeaders({
           <li>{renderNavItem("ABOUT_ME", "About", "#hero")}</li>
           <li>{renderNavItem("SKILLS", "Skills", "#skills")}</li>
           <li>{renderNavItem("PROJECTS", "Projects", "#projects")}</li>
-          <li>{renderNavItem("CONTACT_ME", "Contact", "#contact")}</li>
         </ul>
       </nav>
     </header>

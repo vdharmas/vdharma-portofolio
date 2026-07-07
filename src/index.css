@@ -25,6 +25,10 @@ a {
   text-decoration: none;
 }
 
+p {
+ text-align: justify;
+}
+
 section h2 {
   font-size: 1.75rem;
   margin-bottom: 1rem;
@@ -49,8 +53,6 @@ section h2 {
   position: sticky;
   width: 100vw;
   top: 0;
-  border-bottom: 1px solid var(--border);
-  background: rgba(15, 17, 21, 0.85);
   /* background: rgba(15, 17, 21, 0.85);
   backdrop-filter: blur(6px);
   z-index: 10; */
@@ -106,10 +108,7 @@ section h2 {
   color: var(--text);
 }
 
-#desktop-main-nav a {
-  color: var(--muted);
-  font-size: 0.95rem;
-}
+
 
 #desktop-main-nav a:hover {
   color: var(--text);
@@ -198,7 +197,13 @@ main section {
   align-items: center;
   gap: 0.5rem;
   width: 5rem;
+  transition: all 0.5s ease;
 }
+
+.skill-tile:hover  {
+  transform: scale(1.15);
+}
+
 
 .skill-logo-box {
   width: 4.5rem;
@@ -441,15 +446,16 @@ main section {
 
 #desktop-pagination {
   display: flex;
-  justify-content: center;
+  justify-content: space-between;
   gap: 1rem;
-  padding: 1rem;
-  border-top: 1px solid var(--border);
+  padding-top: 1rem;
+  padding-inline: 4.5rem;
 }
 
-#desktop-pagination .button:disabled {
-  opacity: 0.4;
-  cursor: not-allowed;
+#desktop-pagination .button {
+  border: 1px solid var(--border);
+  background: transparent;
+  font-size: 1rem;
 }
 
 #main-nav button {
@@ -471,7 +477,8 @@ main section {
   background: none;
   border: none;
   color: var(--muted);
-  font-size: 0.95rem;
+  font-size: 20px;
+  font-weight: 700;
   cursor: pointer;
   padding: 0;
   font-family: inherit;
@@ -481,16 +488,21 @@ main section {
 #desktop-main-nav button.active {
   color: var(--text);
 }
+#page-desktop{
+
+}
 
 #page-desktop #hero {
-  background: var(--bg);
+  text-align: left;
+  margin-inline: 6.5rem;
+  
 }
 
 #page-desktop #skills {
+  margin-inline: 6.5rem;
 }
 
 #page-desktop #projects {
+  margin-inline: 6.5rem;
 }
 
-#page-desktop #contact {
-}

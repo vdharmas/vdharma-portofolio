@@ -1,6 +1,10 @@
 import ProfileImage from "../../assets/Profile.png";
 
-export default function IntroductionSections() {
+type Props = {
+  onPressProjects: () => void;
+};
+
+export default function IntroductionSections({ onPressProjects }: Props) {
   return (
     <section id="hero">
       <img
@@ -13,10 +17,10 @@ export default function IntroductionSections() {
         Frontend engineer building fast, accessible web & mobile apps.
       </p>
       <div className="cta">
-        <a href="#projects" className="button primary">
+        <button className="button primary" onClick={onPressProjects}>
           View my work
-        </a>
-        <a href="#contact" className="button">
+        </button>
+        <a href="mailto:vincent.simanjaya@gmail.com" className="button">
           Get in touch
         </a>
       </div>

@@ -1,4 +1,5 @@
-import type { HomePageSections } from "../homeSections";
+import type { HomePageSections } from "../../types";
+import { scrollToID } from "../helpers";
 
 type HeadersProps = {
   activeSection?: HomePageSections;
@@ -14,13 +15,26 @@ export default function Headers({ activeSection, onNavigate }: HeadersProps) {
     href: string,
   ) {
     if (!isPaginated) {
-      return <a href={href}>{label}</a>;
+      return (
+        <button
+          type="button"
+          className={activeSection === sectionId ? "active" : undefined}
+          onClick={() => {
+            scrollToID(href);
+          }}
+        >
+          {label}
+        </button>
+      );
     }
     return (
       <button
         type="button"
         className={activeSection === sectionId ? "active" : undefined}
-        onClick={() => onNavigate(sectionId)}
+        onClick={() => {
+          onNavigate(sectionId);
+          scrollToID(href);
+        }}
       >
         {label}
       </button>
@@ -30,9 +44,6 @@ export default function Headers({ activeSection, onNavigate }: HeadersProps) {
   return (
     <header id="site-header">
       <nav id="main-nav">
-        <a href="#hero" className="brand">
-          Vincent
-        </a>
         <ul>
           <li>{renderNavItem("ABOUT_ME", "About", "#hero")}</li>
           <li>{renderNavItem("SKILLS", "Skills", "#skills")}</li>
