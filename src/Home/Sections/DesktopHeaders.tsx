@@ -31,11 +31,8 @@ export default function DesktopHeaders({
   }
 
   return (
-    <header id="site-header">
-      <nav id="main-nav">
-        <a href="#hero" className="brand">
-          Vincent
-        </a>
+    <header id="desktop-site-header">
+      <nav id="desktop-main-nav">
         <ul>
           <li>{renderNavItem("ABOUT_ME", "About", "#hero")}</li>
           <li>{renderNavItem("SKILLS", "Skills", "#skills")}</li>

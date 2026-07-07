@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { DesktopHeaders, Headers } from "./Sections";
+import { DesktopHeaders } from "./Sections";
 import { ORDERED_HOME_SECTIONS } from "./homeSections";
 
 function HomeDesktop() {

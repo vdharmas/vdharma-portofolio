@@ -1,4 +1,4 @@
-import { SKILL_CATEGORIES } from "../../contsnts";
+import { SKILL_CATEGORIES } from "../../contants";
 
 function SkillsSection() {
   return (
