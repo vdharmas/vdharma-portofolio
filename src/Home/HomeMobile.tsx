@@ -2,7 +2,6 @@ import {
   IntroductionSections,
   ProjectsSection,
   SkillsSection,
-  AboutMeSection,
   Headers,
   ContactMeSection,
 } from "./Sections";
@@ -13,7 +12,6 @@ function HomeMobile() {
       <Headers />
       <IntroductionSections />
       <main>
-        <AboutMeSection />
         <SkillsSection />
         <ProjectsSection />
         <ContactMeSection />

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Headers } from "./Sections";
+import { DesktopHeaders, Headers } from "./Sections";
 import { ORDERED_HOME_SECTIONS } from "./homeSections";
 
 function HomeDesktop() {
@@ -18,9 +18,12 @@ function HomeDesktop() {
     );
   }
 
+  const sectionCount = ORDERED_HOME_SECTIONS.length;
+  const slideWidthPercent = 100 / sectionCount;
+
   return (
     <div id="page-desktop">
-      {/* <Headers
+      <DesktopHeaders
         activeSection={ORDERED_HOME_SECTIONS[activeIndex].id}
         onNavigate={(sectionId) =>
           setActiveIndex(
@@ -29,18 +32,22 @@ function HomeDesktop() {
             ),
           )
         }
-      /> */}
+      />
 
       <div id="desktop-viewport">
         <div
           id="desktop-track"
           style={{
-            width: `${ORDERED_HOME_SECTIONS.length * 100}%`,
-            transform: `translateX(-${(activeIndex * 100) / ORDERED_HOME_SECTIONS.length}%)`,
+            width: `${sectionCount * 100}%`,
+            transform: `translateX(-${activeIndex * slideWidthPercent}%)`,
           }}
         >
           {ORDERED_HOME_SECTIONS.map(({ id, Component }) => (
-            <div className="desktop-slide" key={id}>
+            <div
+              className="desktop-slide"
+              key={id}
+              style={{ width: `${slideWidthPercent}%` }}
+            >
               <Component />
             </div>
           ))}

@@ -1,4 +1,3 @@
-import { Link } from "react-router";
 import type { HomePageSections } from "../homeSections";
 
 type HeadersProps = {
@@ -35,13 +34,10 @@ export default function Headers({ activeSection, onNavigate }: HeadersProps) {
           Vincent
         </a>
         <ul>
-          <li>{renderNavItem("ABOUT_ME", "About", "#")}</li>
+          <li>{renderNavItem("ABOUT_ME", "About", "#hero")}</li>
           <li>{renderNavItem("SKILLS", "Skills", "#skills")}</li>
           <li>{renderNavItem("PROJECTS", "Projects", "#projects")}</li>
           <li>{renderNavItem("CONTACT_ME", "Contact", "#contact")}</li>
-          <li>
-            <Link to="/about">Demo route</Link>
-          </li>
         </ul>
       </nav>
     </header>

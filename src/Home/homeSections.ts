@@ -3,12 +3,10 @@ import {
   IntroductionSections,
   ProjectsSection,
   SkillsSection,
-  AboutMeSection,
   ContactMeSection,
 } from "./Sections";
 
 export const HomePageSections = {
-  INITIAL: "INITIAL",
   ABOUT_ME: "ABOUT_ME",
   SKILLS: "SKILLS",
   PROJECTS: "PROJECTS",
@@ -26,11 +24,10 @@ type HomeSectionConfig = {
 
 export const ORDERED_HOME_SECTIONS: HomeSectionConfig[] = [
   {
-    id: HomePageSections.INITIAL,
-    label: "Home",
+    id: HomePageSections.ABOUT_ME,
+    label: "About",
     Component: IntroductionSections,
   },
-  { id: HomePageSections.ABOUT_ME, label: "About", Component: AboutMeSection },
   { id: HomePageSections.SKILLS, label: "Skills", Component: SkillsSection },
   {
     id: HomePageSections.PROJECTS,
