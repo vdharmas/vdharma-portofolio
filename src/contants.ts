@@ -13,8 +13,8 @@ export const SKILL_CATEGORIES: { title: string; skills: Skill[] }[] = [
         logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg",
       },
       {
-        name: "React",
-        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
+        name: "React.js",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/reactnative/reactnative-original.svg",
       },
       {
         name: "React Native",

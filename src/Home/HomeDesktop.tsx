@@ -143,7 +143,7 @@ function HomeDesktop() {
             onClick={goToNext}
             disabled={isLastSection}
           >
-            Go to {NextText}{" "}
+            Go to {NextText}
             <svg
               className="pagination-arrow right"
               width="22"

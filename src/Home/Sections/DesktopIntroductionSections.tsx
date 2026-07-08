@@ -4,7 +4,9 @@ type Props = {
   onPressProjects: () => void;
 };
 
-export default function DesktopIntroductionSections({ onPressProjects }: Props) {
+export default function DesktopIntroductionSections({
+  onPressProjects,
+}: Props) {
   return (
     <section id="hero">
       <img
@@ -12,12 +14,29 @@ export default function DesktopIntroductionSections({ onPressProjects }: Props) 
         alt="Vincent Dharma Simanjaya"
         className="avatar"
       />
-      <h1>Hi, I&apos;m Vincent Dharma Simanjaya</h1>
-      <p className="tagline">
-        Full Stack engineer building fast, accessible web & mobile apps. With
-        focus on <br />
-        clean, scalable, and maintainable code.
-      </p>
+      <div className="intro-wrapper">
+        <div>
+          <h1>Hi, I&apos;m Vincent Dharma Simanjaya</h1>
+          <p className="tagline">
+            Full Stack engineer building fast, accessible web & mobile apps.
+            With focus on <br />
+            clean, scalable, and maintainable code.
+          </p>
+        </div>
+        <div className="cta">
+          <button className="button primary" onClick={onPressProjects}>
+            View my work
+          </button>
+          <button
+            className="button secondary"
+            onClick={() =>
+              (window.location.href = "mailto:vincent.simanjaya@gmail.com")
+            }
+          >
+            Get in touch
+          </button>
+        </div>
+      </div>
       <h2>About me</h2>
       <p>
         I&apos;m a Full Stack Engineer with over 6 years of experience designing
@@ -38,15 +57,6 @@ export default function DesktopIntroductionSections({ onPressProjects }: Props) 
         challenges such as learning new tech stacks, improving existing systems,
         and turning complex problems into clean, simple interfaces.
       </p>
-
-      <div className="cta">
-        <button className="button primary" onClick={onPressProjects}>
-          View my work
-        </button>
-        <a href="mailto:vincent.simanjaya@gmail.com" className="button">
-          Get in touch
-        </a>
-      </div>
     </section>
   );
 }
