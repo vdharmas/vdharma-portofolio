@@ -68,7 +68,7 @@ export const SKILL_CATEGORIES: { title: string; skills: Skill[] }[] = [
       },
       {
         name: "CapRover",
-        logo: "https://raw.githubusercontent.com/caprover/caprover-website/master/graphics/logo.svg",
+        logo: "https://caprover.com/img/logo.png",
       },
       {
         name: "AWS",

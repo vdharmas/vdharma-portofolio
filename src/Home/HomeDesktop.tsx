@@ -88,7 +88,7 @@ function HomeDesktop() {
             if (id === HomePageSections.ABOUT_ME) {
               content = (
                 <IntroductionSections
-                  onPressProjects={() => setActiveIndex(1)}
+                  onPressProjects={() => setActiveIndex(2)}
                 />
               );
             } else if (id === HomePageSections.SKILLS) {

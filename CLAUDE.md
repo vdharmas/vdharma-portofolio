@@ -9,7 +9,6 @@
 ## Stack
 
 - Stack: React + React-Router.
-- Prefer SSR whenever possible.
 - Prefer Tailwind for styling. Only fall back to `.css` files or `<style>` tags when Tailwind can't achieve the desired style.
 
 ## Folder Structure
