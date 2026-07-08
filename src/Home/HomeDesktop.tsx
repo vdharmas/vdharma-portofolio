@@ -1,7 +1,7 @@
 import { useMemo, useState, type ReactElement } from "react";
 import {
   DesktopHeaders,
-  IntroductionSections,
+  DesktopIntroductionSections,
   ProjectsSection,
   SkillsSection,
 } from "./Sections";
@@ -87,7 +87,7 @@ function HomeDesktop() {
             let content: ReactElement = <div />;
             if (id === HomePageSections.ABOUT_ME) {
               content = (
-                <IntroductionSections
+                <DesktopIntroductionSections
                   onPressProjects={() => setActiveIndex(2)}
                 />
               );
@@ -114,10 +114,23 @@ function HomeDesktop() {
         {PreviousText ? (
           <button
             type="button"
-            className="button"
+            className="button pagination-prev"
             onClick={goToPrevious}
             disabled={isFirstSection}
           >
+            <svg
+              className="pagination-arrow left"
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="3"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <path d="M19 12H5M12 19l-7-7 7-7" />
+            </svg>{" "}
             Go to {PreviousText}
           </button>
         ) : (
@@ -126,11 +139,24 @@ function HomeDesktop() {
         {NextText ? (
           <button
             type="button"
-            className="button"
+            className="button pagination-next"
             onClick={goToNext}
             disabled={isLastSection}
           >
-            Go to {NextText}
+            Go to {NextText}{" "}
+            <svg
+              className="pagination-arrow right"
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="3"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
           </button>
         ) : (
           <div />

@@ -1,5 +1,5 @@
 :root {
-  --bg: #FFE137;
+  --bg: #FBEC5D;
   --surface: #171a21;
   --text: #171a21;
   --muted: rgba(23, 26, 33, 0.75);
@@ -426,7 +426,7 @@ a.button.primary {
 
 #site-footer p {
   text-align: center;
-  padding: 2rem 1.5rem;
+  padding: 1rem 1.5rem;
   color: var(--text);
   font-size: 0.9rem;
 }
@@ -469,9 +469,33 @@ a.button.primary {
 }
 
 #desktop-pagination .button {
-  border: 1px solid var(--border);
+  border: none;
   background: transparent;
   font-size: 1rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: transform 0.15s ease;
+}
+
+#desktop-pagination .pagination-arrow {
+  flex-shrink: 0;
+}
+
+#desktop-pagination .pagination-arrow.left {
+align-self: flex-start;
+}
+
+#desktop-pagination .pagination-arrow.right {
+  transform: rotate(0deg);
+}
+
+#desktop-pagination .pagination-prev:hover {
+  transform: translateX(-4px);
+}
+
+#desktop-pagination .pagination-next:hover {
+  transform: translateX(4px);
 }
 
 #main-nav button {
