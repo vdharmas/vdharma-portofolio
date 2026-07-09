@@ -1,5 +1,6 @@
 import type { HomePageSections } from "../../types";
 import { scrollToID } from "../helpers";
+import "./Headers.css";
 
 type HeadersProps = {
   activeSection?: HomePageSections;
@@ -45,7 +46,7 @@ export default function Headers({ activeSection, onNavigate }: HeadersProps) {
     <header id="site-header">
       <nav id="main-nav">
         <ul>
-          <li>{renderNavItem("ABOUT_ME", "About", "#hero")}</li>
+          <li>{renderNavItem("ABOUT_ME", "About", "#hero-mobile")}</li>
           <li>{renderNavItem("SKILLS", "Skills", "#skills")}</li>
           <li>{renderNavItem("PROJECTS", "Projects", "#projects")}</li>
           <li>{renderNavItem("CONTACT_ME", "Contact", "#contact")}</li>

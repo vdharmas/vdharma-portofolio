@@ -1,0 +1,32 @@
+#contact {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+#contact p {
+  text-align: center;
+}
+
+#contact .button {
+  margin: 1rem 0 2rem;
+  text-align: center;
+}
+
+.social-list {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  list-style: none;
+  padding: 0;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  fill: var(--muted);
+}
+
+.social-list a:hover .icon {
+  fill: var(--text);
+}

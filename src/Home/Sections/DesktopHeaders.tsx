@@ -1,4 +1,5 @@
 import type { HomePageSections } from "../../types";
+import "./DesktopHeaders.css";
 
 type HeadersProps = {
   activeSection?: HomePageSections;

@@ -1,15 +1,15 @@
-import { DBO, Kodesk, PUTJ, Sellflow, Tripwell } from "../../projects";
+import ProjectShowcase from "../../projects/ProjectShowcase";
+import { PROJECTS } from "../../projects/projectsData";
+import "./ProjectsSections.css";
 
 function ProjectsSection() {
   return (
     <section id="projects">
       <h2>Projects</h2>
       <div className="project-showcase-list">
-        <Kodesk />
-        <Sellflow />
-        <Tripwell />
-        <PUTJ />
-        <DBO />
+        {PROJECTS.map((project) => (
+          <ProjectShowcase key={project.id} {...project} />
+        ))}
       </div>
     </section>
   );

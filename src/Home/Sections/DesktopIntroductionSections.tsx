@@ -1,4 +1,5 @@
 import ProfileImage from "../../assets/Profile.png";
+import "./DesktopIntroductionSections.css";
 
 type Props = {
   onPressProjects: () => void;

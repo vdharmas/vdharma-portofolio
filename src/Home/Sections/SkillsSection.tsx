@@ -1,4 +1,5 @@
 import { SKILL_CATEGORIES } from "../../contants";
+import "./SkillsSection.css";
 
 function SkillsSection() {
   return (

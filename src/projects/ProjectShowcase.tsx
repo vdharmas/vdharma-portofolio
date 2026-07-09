@@ -1,3 +1,5 @@
+import "./ProjectShowcase.css";
+
 type DeviceFrameProps = {
   variant: "desktop" | "mobile";
   media?: string;

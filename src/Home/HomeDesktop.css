@@ -1,0 +1,76 @@
+#page-desktop {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+#page-desktop #hero {
+  text-align: left;
+  margin-inline: 6.5rem;
+}
+
+#page-desktop #skills {
+  margin-inline: 6.5rem;
+}
+
+#page-desktop #projects {
+  margin-inline: 6.5rem;
+}
+
+#desktop-viewport {
+  flex: 1;
+  overflow: hidden;
+}
+
+#desktop-track {
+  display: flex;
+  height: 100%;
+  transition: transform 0.4s ease;
+}
+
+.desktop-slide {
+  height: 100%;
+  overflow-y: auto;
+  flex-shrink: 0;
+}
+
+#desktop-pagination {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1rem;
+  padding-inline: 6.5rem;
+}
+
+#desktop-pagination .button {
+  border: none;
+  background: transparent;
+  font-size: 1rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  transition: transform 0.15s ease;
+  cursor: pointer;
+}
+
+#desktop-pagination .pagination-arrow {
+  flex-shrink: 0;
+}
+
+#desktop-pagination .pagination-arrow.left {
+  align-self: flex-start;
+}
+
+#desktop-pagination .pagination-arrow.right {
+  transform: rotate(0deg);
+}
+
+#desktop-pagination .pagination-prev:hover {
+  transform: translateX(-4px);
+}
+
+#desktop-pagination .pagination-next:hover {
+  transform: translateX(4px);
+}

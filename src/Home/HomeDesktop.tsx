@@ -7,6 +7,7 @@ import {
 } from "./Sections";
 
 import { HomePageSections } from "../types";
+import "./HomeDesktop.css";
 
 type HomeSectionConfig = {
   id: HomePageSections;

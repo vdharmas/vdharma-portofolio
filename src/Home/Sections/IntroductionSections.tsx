@@ -1,12 +1,9 @@
 import ProfileImage from "../../assets/Profile.png";
+import "./IntroductionSections.css";
 
-type Props = {
-  onPressProjects: () => void;
-};
-
-export default function IntroductionSections({ onPressProjects }: Props) {
+export default function IntroductionSections() {
   return (
-    <section id="hero">
+    <section id="hero-mobile">
       <img
         src={ProfileImage}
         alt="Vincent Dharma Simanjaya"
@@ -15,8 +12,7 @@ export default function IntroductionSections({ onPressProjects }: Props) {
       <h1>Hi, I&apos;m Vincent Dharma Simanjaya</h1>
       <p className="tagline">
         Full Stack engineer building fast, accessible web & mobile apps. With
-        focus on <br />
-        clean, scalable, and maintainable code.
+        focus on clean, scalable, and maintainable code.
       </p>
       <h2>About me</h2>
       <p>
@@ -38,15 +34,6 @@ export default function IntroductionSections({ onPressProjects }: Props) {
         challenges such as learning new tech stacks, improving existing systems,
         and turning complex problems into clean, simple interfaces.
       </p>
-
-      <div className="cta">
-        <button className="button primary" onClick={onPressProjects}>
-          View my work
-        </button>
-        <a href="mailto:vincent.simanjaya@gmail.com" className="button">
-          Get in touch
-        </a>
-      </div>
     </section>
   );
 }
