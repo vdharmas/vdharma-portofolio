@@ -1,4 +1,5 @@
 import { useMemo, useState, type ReactElement } from "react";
+import { useLocation } from "react-router";
 import {
   DesktopHeaders,
   DesktopIntroductionSections,
@@ -14,8 +15,15 @@ type HomeSectionConfig = {
   label: string;
 };
 
+type HomeDesktopLocationState = {
+  activeIndex?: number;
+};
+
 function HomeDesktop() {
-  const [activeIndex, setActiveIndex] = useState(0);
+  const location = useLocation();
+  const initialActiveIndex =
+    (location.state as HomeDesktopLocationState | null)?.activeIndex ?? 0;
+  const [activeIndex, setActiveIndex] = useState(initialActiveIndex);
 
   const ORDERED_HOME_SECTIONS: HomeSectionConfig[] = [
     {

@@ -1,10 +1,18 @@
 # Project Guidelines
 
+## About The Project
+
+- This project is my personal portofolio site that should be minimal looking
+- This project should support both mobile and desktop view
+- Any kind of changes made should be as minimal changes as possible
+- There should be typecheck at every last step that is allowed to run automatically but the build itself shouldn't be run with claude but manually on the terminal
+
 ## Code Style
 
 - Use camelCase for all variables.
 - Use SCREAMING_SNAKE_CASE (CAPS with underscores) for constants.
 - Never abbreviate variable names (e.g. don't shorten `tableRow` to `tr`) — always use the full, descriptive name in camelCase.
+- always use prettier as a formatter when doing the code
 
 ## Stack
 
@@ -21,10 +29,9 @@ This project only have Frontends
 
 - on the top of the spec files, describe what you do in here briefly, max 3 sentence.
 - Before implementing or running any code for a feature, write the spec first and get it approved.
-- Specs should be as detailed as possible, including code samples, and written to be readable by users.
+- Spec should include simple explanation that can be understood easily by high school student
 - If a spec is long, split it into multiple phases, one file per phase.
 - Place spec files in `/docs/specs/<featurename>/<name><phase>.md`.
-- Always include clear explanation why and what are you doing
 
 ## Markdown File Naming
 

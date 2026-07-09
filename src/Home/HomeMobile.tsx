@@ -1,3 +1,5 @@
+import { useEffect } from "react";
+import { useLocation } from "react-router";
 import {
   IntroductionSections,
   ProjectsSection,
@@ -5,9 +7,25 @@ import {
   Headers,
   ContactMeSection,
 } from "./Sections";
+import { scrollToID } from "./helpers";
 import "./HomeMobile.css";
 
+type HomeMobileLocationState = {
+  scrollToId?: string;
+};
+
 function HomeMobile() {
+  const location = useLocation();
+
+  useEffect(() => {
+    const scrollToId = (location.state as HomeMobileLocationState | null)
+      ?.scrollToId;
+    if (scrollToId) {
+      scrollToID(scrollToId);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   return (
     <div id="page">
       <Headers />

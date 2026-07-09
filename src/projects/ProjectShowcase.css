@@ -1,7 +1,7 @@
 .project-showcase {
   display: flex;
   gap: 2.5rem;
-  align-items: center;
+  align-items: flex-start;
 }
 
 .project-mockups {
@@ -111,6 +111,16 @@
 
 .highlight-list li {
   margin-bottom: 0.4rem;
+}
+
+.project-details-button {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  padding: 0.5rem 1rem;
+  font: inherit;
+  cursor: pointer;
 }
 
 @media (max-width: 1023px) {

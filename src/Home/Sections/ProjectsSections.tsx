@@ -8,7 +8,7 @@ function ProjectsSection() {
       <h2>Projects</h2>
       <div className="project-showcase-list">
         {PROJECTS.map((project) => (
-          <ProjectShowcase key={project.id} {...project} />
+          <ProjectShowcase key={project.slug} {...project} />
         ))}
       </div>
     </section>

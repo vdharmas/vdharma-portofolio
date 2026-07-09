@@ -1,12 +1,13 @@
+import { useNavigate } from "react-router";
 import "./ProjectShowcase.css";
 
-type DeviceFrameProps = {
+export type DeviceFrameProps = {
   variant: "desktop" | "mobile";
   media?: string;
   alt: string;
 };
 
-function DeviceFrame({ variant, media, alt }: DeviceFrameProps) {
+export function DeviceFrame({ variant, media, alt }: DeviceFrameProps) {
   return (
     <div className={`device-frame device-frame--${variant}`}>
       {variant === "desktop" && (
@@ -31,6 +32,7 @@ function DeviceFrame({ variant, media, alt }: DeviceFrameProps) {
 }
 
 type ProjectShowcaseProps = {
+  slug: string;
   title: string;
   description: string;
   highlights: string[];
@@ -40,6 +42,7 @@ type ProjectShowcaseProps = {
 };
 
 function ProjectShowcase({
+  slug,
   title,
   description,
   highlights,
@@ -47,6 +50,8 @@ function ProjectShowcase({
   mobileMedia,
   link,
 }: ProjectShowcaseProps) {
+  const navigate = useNavigate();
+
   return (
     <article className="project-showcase">
       <div className="project-mockups">
@@ -71,6 +76,13 @@ function ProjectShowcase({
           ))}
         </ul>
         {link && <a href={link}>View project &rarr;</a>}
+        <button
+          type="button"
+          className="project-details-button"
+          onClick={() => navigate(`/projects/${slug}`)}
+        >
+          View details
+        </button>
       </div>
     </article>
   );
