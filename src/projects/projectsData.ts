@@ -1,10 +1,11 @@
+import putjDesktopMedia from "../assets/projects/putj.png";
+
 export type ProjectContent = {
   slug: string;
   title: string;
   description: string;
   highlights: string[];
   desktopMedia?: string;
-  mobileMedia?: string;
   previewUrl?: string;
   link?: string;
 };
@@ -24,6 +25,9 @@ export const PROJECTS: ProjectContent[] = [
     link: "https://kodesk.io/",
     previewUrl:
       "https://drive.google.com/drive/folders/1UQa47TyXRYh-KONgYXltBFTBW8cZLK5H?usp=drive_link",
+
+    desktopMedia:
+      "https://kodesk.io/static/media/kodeskLogo.01150b2b327333f88fd7.png",
   },
   {
     slug: "sellflow",
@@ -36,6 +40,8 @@ export const PROJECTS: ProjectContent[] = [
       "The project's visibility directly attracted 2-3 new clients to the company, demonstrating its value as both a product and a business development tool.",
     ],
     link: "https://github.com/sstur/sellflow",
+    desktopMedia:
+      "https://user-images.githubusercontent.com/369384/73599036-f5cfcf00-44f3-11ea-9696-91e9c56b6e49.png",
   },
   {
     slug: "tripwell",
@@ -51,6 +57,8 @@ export const PROJECTS: ProjectContent[] = [
     previewUrl:
       "https://drive.google.com/drive/folders/1lT4Ww64Z67DBFc6UNrDecStRWy0GolV-?usp=sharing",
     link: "https://apps.apple.com/us/app/tripwell/id1492222459",
+    desktopMedia:
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/bc/bb/ec/bcbbec05-53d0-fbca-2833-14b6f50a4187/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/400x400ia-75.webp",
   },
   {
     slug: "putj",
@@ -65,6 +73,7 @@ export const PROJECTS: ProjectContent[] = [
     ],
     previewUrl:
       "https://drive.google.com/drive/folders/1hEThaCdycbQT4NJHMldhhtdU7hGapBsi?usp=drive_link",
+    desktopMedia: putjDesktopMedia,
   },
   {
     slug: "dbo",
@@ -81,6 +90,8 @@ export const PROJECTS: ProjectContent[] = [
       "Communicated directly with clients and management to analyze requirements and distribute tasks across the team.",
     ],
     link: "https://play.google.com/store/apps/details?id=com.dbo.newdboindonesiahd&hl=id",
+    desktopMedia:
+      "https://dbo.id/wp-content/uploads/2025/06/Logo-DBO-Putih-3-scaled.png",
   },
   {
     slug: "cargoPOS",
@@ -96,5 +107,6 @@ export const PROJECTS: ProjectContent[] = [
     ],
     previewUrl:
       "https://drive.google.com/drive/folders/1DQkKz1BGdVTDvTStMXkbhT13zixKFd7p?usp=drive_link",
+    desktopMedia: "https://cdn-icons-png.flaticon.com/512/57/57490.png",
   },
 ];

@@ -1,31 +1,26 @@
 import "./ProjectShowcase.css";
 
 export type DeviceFrameProps = {
-  variant: "desktop" | "mobile";
   media?: string;
   alt: string;
 };
 
-export function DeviceFrame({ variant, media, alt }: DeviceFrameProps) {
+export function DeviceFrame({ media, alt }: DeviceFrameProps) {
   return (
-    <div className={`device-frame device-frame--${variant}`}>
-      {variant === "desktop" && (
-        <div className="device-frame__chrome">
-          <span className="device-dot" />
-          <span className="device-dot" />
-          <span className="device-dot" />
-        </div>
-      )}
-      {variant === "mobile" && <div className="device-frame__notch" />}
+    <div className={`device-frame device-frame--desktop`}>
+      <div className="device-frame__chrome">
+        <span className="device-dot device-dot--red" />
+        <span className="device-dot device-dot--yellow" />
+        <span className="device-dot device-dot--green" />
+      </div>
       <div className="device-frame__screen">
         {media ? (
           <img src={media} alt={alt} loading="lazy" />
         ) : (
-          <span className="device-frame__placeholder">
-            {variant === "desktop" ? "Desktop preview" : "Mobile preview"}
-          </span>
+          <span className="device-frame__placeholder">preview</span>
         )}
       </div>
+      <div className="device-frame__bottom-bar" />
     </div>
   );
 }
@@ -35,7 +30,6 @@ type ProjectShowcaseProps = {
   description: string;
   highlights: string[];
   desktopMedia?: string;
-  mobileMedia?: string;
   link?: string;
   previewUrl?: string;
 };
@@ -45,23 +39,13 @@ function ProjectShowcase({
   description,
   highlights,
   desktopMedia,
-  mobileMedia,
   link,
   previewUrl,
 }: ProjectShowcaseProps) {
   return (
     <article className="project-showcase">
       <div className="project-mockups">
-        <DeviceFrame
-          variant="desktop"
-          media={desktopMedia}
-          alt={`${title} desktop view`}
-        />
-        <DeviceFrame
-          variant="mobile"
-          media={mobileMedia}
-          alt={`${title} mobile view`}
-        />
+        <DeviceFrame media={desktopMedia} alt={`${title} desktop view`} />
       </div>
       <div className="project-info">
         <h3>{title}</h3>
@@ -85,7 +69,12 @@ function ProjectShowcase({
             </a>
           )}
           {link && (
-            <a className="project-details-button" href={link}>
+            <a
+              className="project-details-button"
+              target="_blank"
+              rel="noopener noreferrer"
+              href={link}
+            >
               View project &rarr;
             </a>
           )}
