@@ -4,7 +4,7 @@ import "./SkillsSection.css";
 function SkillsSection() {
   return (
     <section id="skills">
-      <h2>Tech Stack</h2>
+      <h2>SKILLS</h2>
       <p>
         Ever since I started my journey as a software developer, I've been
         passionate about learning and exploring new technologies. Over the

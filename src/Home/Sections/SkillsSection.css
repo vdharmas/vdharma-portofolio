@@ -39,7 +39,7 @@
 .skill-logo-box {
   width: 4.5rem;
   height: 4.5rem;
-  background: var(--bg);
+  background:white;
   border: 1px solid var(--border);
   border-radius: 12px;
   display: flex;

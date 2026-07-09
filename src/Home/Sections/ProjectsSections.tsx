@@ -5,8 +5,7 @@ import "./ProjectsSections.css";
 function ProjectsSection() {
   return (
     <section id="projects">
-      <h2>Projects</h2>
-      <p>Here are some </p>
+      <h2>PROJECTS</h2>
       <div className="project-showcase-list">
         {PROJECTS.map((project) => (
           <ProjectShowcase key={project.slug} {...project} />
