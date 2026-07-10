@@ -49,7 +49,7 @@ export default function DesktopIntroductionSections({
         enterprise applications. On those experiences, I have gained a deep
         understanding of the software development lifecycle, from designing
         phase to deployment and maintenance. I have experience in leadership
-        roles in fx rontend development for small scale team for around 2 years
+        roles in frontend development for small scale team for around 2 years
         and during those years I make technical decisions, breaking down tasks,
         mentoring team members, review code to maintain high code quality.
         Besides that I also have experience in backend development, DevOps, and
